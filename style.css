@@ -1,0 +1,164 @@
+body {
+  font-family: Arial, sans-serif;
+  color: #444;
+}
+
+.navbar {
+  background-color: white;
+  border-bottom: 3px solid #2e7d32;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  color: #1b5e20;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #2e7d32;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px;
+}
+
+#home {
+  background-image: linear-gradient(rgba(20, 60, 25, 0.55), rgba(20, 60, 25, 0.55)), url(images/hero.jpg);
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 130px 20px;
+}
+
+#home h1 {
+  font-weight: bold;
+}
+
+#home p {
+  font-size: 20px;
+}
+
+.about-img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.grey {
+  background-color: #eef2ee;
+}
+
+.btn-green {
+  background-color: #2e7d32;
+  color: white;
+  padding: 10px 25px;
+}
+
+.btn-green:hover {
+  background-color: #1b5e20;
+  color: white;
+}
+
+.section {
+  padding: 50px 0;
+}
+
+h2, h3 {
+  color: #1b5e20;
+  font-weight: bold;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.page-title {
+  background-color: #2e7d32;
+  color: white;
+  text-align: center;
+  padding: 35px 0;
+}
+
+.page-title h1 {
+  margin: 0;
+}
+
+.card-box {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  text-align: center;
+  overflow: hidden;
+  margin-bottom: 25px;
+}
+
+.card-box img {
+  width: 100%;
+}
+
+.card-box h4 {
+  margin-top: 15px;
+}
+
+.price {
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+.item {
+  display: flex;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 25px;
+}
+
+.item img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+}
+
+.item-text {
+  padding: 15px;
+}
+
+.item-text h4 {
+  color: #1b5e20;
+}
+
+.banner {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+#gallery .row img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 25px;
+}
+
+.info {
+  background-color: #eef2ee;
+  padding: 25px;
+  border-radius: 10px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.info h4 {
+  color: #2e7d32;
+}
+
+#footer {
+  background-color: #1b3d24;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+#footer a {
+  color: white;
+  margin: 0 10px;
+}
